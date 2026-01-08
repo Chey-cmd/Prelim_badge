@@ -1,0 +1,21 @@
+/* Navigation styling */
+.navbar {
+  transition: all 0.3s ease-in-out;
+  padding: 1rem 0;
+}
+
+.nav-link {
+  font-weight: 500;
+  color: #555 !important;
+  margin-right: 15px;
+}
+
+.nav-link:hover {
+  color: #000 !important;
+}
+
+/* Ensure the main content doesn't get hidden behind the sticky navbar */
+router-outlet + * {
+  display: block;
+  min-height: 80vh;
+}
